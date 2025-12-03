@@ -19,7 +19,7 @@ Welcome to my profile ^_^
 </div>
 
 
-I'm Liza, junior bioinformatic from Samara, Russia.
+I'm Liza, junior bioinformatician from Samara, Russia.
 
 I completed my bachelor's degree in biology at Pirogov University (Moscow) ╰(*°▽°*)╯ And my graduation thesis was about obtaining nanobodies for the phosphate transporter NaPi2b.
 
